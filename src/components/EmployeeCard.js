@@ -34,14 +34,25 @@ export default function EmployeeCard({ emp, company }) {
             height={68}
             priority
           />
-          <Image
-            className={styles.avatar}
-            src={withBasePath(emp.photo)}
-            alt={`${emp.firstName} ${emp.lastName}`}
-            width={108}
-            height={108}
-            priority
-          />
+          {emp.photo ? (
+            <Image
+              className={styles.avatar}
+              src={withBasePath(emp.photo)}
+              alt={`${emp.firstName} ${emp.lastName}`}
+              width={108}
+              height={108}
+              priority
+            />
+          ) : (
+            <div
+              className={`${styles.avatar} ${styles.initials}`}
+              role="img"
+              aria-label={`${emp.firstName} ${emp.lastName}`}
+            >
+              {emp.firstName[0]}
+              {emp.lastName?.[0]}
+            </div>
+          )}
         </div>
 
         {/* Identity */}

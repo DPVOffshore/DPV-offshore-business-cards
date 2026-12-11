@@ -37,13 +37,34 @@ export default function Home() {
               boxShadow: "0 2px 10px rgba(20,41,63,.08)",
             }}
           >
-            <Image
-              src={withBasePath(e.photo)}
-              alt=""
-              width={44}
-              height={44}
-              style={{ borderRadius: "50%", objectFit: "cover", width: 44, height: 44 }}
-            />
+            {e.photo ? (
+              <Image
+                src={withBasePath(e.photo)}
+                alt=""
+                width={44}
+                height={44}
+                style={{ borderRadius: "50%", objectFit: "cover", width: 44, height: 44 }}
+              />
+            ) : (
+              <span
+                aria-hidden="true"
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  flexShrink: 0,
+                  width: 44,
+                  height: 44,
+                  borderRadius: "50%",
+                  background: "#f2f4f7",
+                  color: "var(--navy)",
+                  fontWeight: 700,
+                }}
+              >
+                {e.firstName[0]}
+                {e.lastName?.[0]}
+              </span>
+            )}
             <span>
               <strong style={{ display: "block", color: "var(--navy)" }}>
                 {e.firstName} {e.lastName}

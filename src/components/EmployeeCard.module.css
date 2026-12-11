@@ -46,6 +46,18 @@
   background: #f2f4f7;
 }
 
+/* Shown when an employee has no photo yet */
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
 /* ---------- Identity ---------- */
 .identity {
   margin-top: 0;

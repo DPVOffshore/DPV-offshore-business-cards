@@ -60,6 +60,20 @@ export const employees = [
     website: "https://www.dpvoffshore.com",
   },
 
+  {
+    slug: "naveen",
+    prefix: "Mr.", // optional honorific, saved into the contact
+    firstName: "Naveen",
+    lastName: "Kumar",
+    title: "Procurement Lead",
+    // photo: "/employees/naveen.jpg", // no photo yet: initials are shown instead
+    phone: "+971 50 341 3853", // mobile (spaces are fine; the dialer strips them)
+    officePhone: "+971 4 580 4314", // UAE office
+    whatsapp: "971503413853", // no plus, no spaces
+    email: "operations@dpvoffshore.com",
+    website: "https://www.dpvoffshore.com",
+  },
+
   // ---- copy from here to add a new employee ----
   // {
   //   slug: "nimal",
